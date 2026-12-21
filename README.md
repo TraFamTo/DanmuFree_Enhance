@@ -1,6 +1,6 @@
 # DanmuFree_Enhance
 
-![License](https://img.shields.io/badge/license-MIT-blue)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-8B3A41)](LICENSE)
 ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?logo=dotnet&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Windows-0078D6?logo=windows11&logoColor=white)
 ![直播](https://img.shields.io/badge/直播-B站·抖音-FB7299)
@@ -15,7 +15,7 @@ B站 / 抖音直播间弹幕桌面客户端（Windows）。把弹幕 / 礼物 / 
 
 本项目 **DanmuFree_Enhance** 基于 [SoraYjy/DanmuFree](https://github.com/SoraYjy/DanmuFree) 修改，原作者为 **Sora（SoraYjy）**。本次开发以原项目 v1.0.10 对应的提交 [`5fec53f`](https://github.com/SoraYjy/DanmuFree/commit/5fec53f) 为基础，面向主播在自己的 B站直播间使用，增加直播统计和房间管理功能。
 
-原项目提供 B站 / 抖音弹幕连接、悬浮窗口、通知、弹幕朗读及定向回复等基础功能。本仓库在此基础上扩展，沿用 **MIT 许可证**，保留原作者版权声明，详见 [LICENSE](LICENSE)。
+原项目提供 B站 / 抖音弹幕连接、悬浮窗口、通知、弹幕朗读及定向回复等基础功能。本项目在此基础上扩展，整体发行版采用 [MITNC-1.0](LICENSE)。原作者的版权声明和上游许可全文见 [第三方声明](THIRD-PARTY-NOTICES.md)。
 
 ## 本版本改动
 
@@ -141,7 +141,7 @@ API 起好后，在 DanmuFree「朗读」TAB 选 **GPT-SoVITS**，填 **服务�
 
 ## 协议
 
-[**MIT**](LICENSE)，随便用、随便改。
+**DanmuFree_Enhance** 整体发行版采用 [MIT + NO CLAUDE 许可证（MITNC-1.0）](LICENSE)。该许可证第 2 条对 Anthropic, PBC 及条款列明的相关主体设有限制。分发本项目时，请保留许可证和[第三方声明](THIRD-PARTY-NOTICES.md)。上游 DanmuFree 代码原有的 MIT 授权及其他第三方组件的许可保持有效。
 
 > ⚠️ `sign/sign.js` 版权归字节跳动，属第三方反混淆产物；使用须遵循抖音服务条款，本项目仅作技术学习与个人自用。B站 / 抖音名称、Logo 及接口归各自平台所有。
 
